@@ -1,2 +1,4 @@
 # Ignore large data files that exceed GitHub's file size limit
 data/creditcard.csv
+data/adult.csv
+data/heart.csv
