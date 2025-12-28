@@ -1,0 +1,11 @@
+=== ClarityMedic AI – Explainability Report ===
+
+Executive Summary:
+The model’s decision was primarily influenced by a small set of dominant features that significantly shifted the prediction.
+
+Top Contributing Factors:
+- capital-gain decreased the predicted income probability
+- fnlwgt increased the predicted income probability
+- age decreased the predicted income probability
+- capital-loss decreased the predicted income probability
+- native-country decreased the predicted income probability

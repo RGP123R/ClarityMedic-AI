@@ -1,0 +1,45 @@
+
+========================================
+🧠 ClarityMedic AI – Persona-Aware Audit Report
+========================================
+
+Generated on: 2025-12-28 17:25:19
+
+----------------------------------------
+📊 DATASET SUMMARY
+----------------------------------------
+Dataset Path     : data/heart.csv
+Total Samples    : 1025
+Positive Cases   : 526
+
+----------------------------------------
+🤖 MODEL INFORMATION
+----------------------------------------
+Model Path       : models/heart.pkl
+Target Column    : target
+
+----------------------------------------
+🩺 AGENT DECISIONS
+----------------------------------------
+Explain Model    : False
+Block Training   : False
+Severity Level   : 30
+
+----------------------------------------
+✅ FINAL STATUS
+----------------------------------------
+Audit Status     : COMPLETED SUCCESSFULLY
+
+----------------------------------------
+📝 INTERPRETATION
+----------------------------------------
+- Severity Level 0–30  : Low Risk
+- Severity Level 31–60 : Moderate Risk
+- Severity Level >60   : High Risk
+
+Current Assessment:
+→ Severity Level 30: Low Risk.
+
+========================================
+End of Report
+========================================

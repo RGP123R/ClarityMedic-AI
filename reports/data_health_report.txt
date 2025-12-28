@@ -1,0 +1,9 @@
+=== ClarityMedic AI – Data Health Report ===
+
+issue: Class Imbalance
+majority_class_count: 37155
+minority_class_count: 11687
+imbalance_ratio: 0.315
+severity_score: 60
+risk: High risk of minority class under-representation.
+recommendation: ['Use class-weighted loss', 'Evaluate recall and F1 instead of accuracy', 'Consider controlled oversampling (SMOTE)']

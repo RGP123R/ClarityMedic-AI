@@ -1,0 +1,23 @@
+=== ClarityMedic AI – Persona-Aware Decision Report ===
+
+Severity Score: 60
+
+--- EXECUTIVE EXPLANATION ---
+This decision was driven by a few dominant factors affecting income prediction. The dataset shows elevated risk (severity score: 60), which may impact fairness and decision reliability.
+
+--- ML_ENGINEER EXPLANATION ---
+SHAP-based local explanation indicates the following dominant contributors:
+- capital-gain decreased the predicted fraud risk score
+- fnlwgt increased the predicted fraud risk score
+- age decreased the predicted fraud risk score
+- capital-loss decreased the predicted fraud risk score
+- native-country decreased the predicted fraud risk score
+
+These features exert the largest influence on the model’s decision boundary.
+
+--- COMPLIANCE EXPLANATION ---
+The model relies on demographic and economic features to make predictions. Given the detected data imbalance (severity score: 60), there is a potential risk of biased outcomes across population groups. Further fairness evaluation is recommended before deployment.
+
+--- END_USER EXPLANATION ---
+Your income prediction was influenced by factors such as age and financial history. Improving stability in these areas could change future outcomes.
+

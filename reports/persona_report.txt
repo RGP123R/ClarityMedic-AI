@@ -1,0 +1,19 @@
+=== ClarityMedic AI – Persona-Aware Decision Report ===
+
+Problem: Medical Risk Assessment
+Severity Score: 30
+Explain Model: False
+Block Training: False
+
+--- EXECUTIVE EXPLANATION ---
+The Medical Risk Assessment model was audited using ClarityMedic AI. The severity score is 30, indicating low to moderate risk. No critical issues were detected, and the model is suitable for controlled deployment.
+
+--- ML_ENGINEER EXPLANATION ---
+For the Medical Risk Assessment task, the audit did not trigger explainability enforcement. Dataset quality and model behavior remain within acceptable thresholds. Routine monitoring is recommended.
+
+--- COMPLIANCE EXPLANATION ---
+The Medical Risk Assessment system does not currently require compliance escalation. The severity score remains below governance enforcement thresholds.
+
+--- END_USER EXPLANATION ---
+This Medical Risk Assessment system has been reviewed for safety and reliability. No major issues were identified during evaluation.
+
